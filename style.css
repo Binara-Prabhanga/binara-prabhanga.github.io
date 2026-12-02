@@ -348,7 +348,7 @@ button{font:inherit;color:inherit}
   /* phones: the stage pins at the top, the panel text scrolls up beneath it */
   .showcase{grid-template-columns:minmax(0,1fr)}
   .showcase > *{min-width:0}
-  .stage{height:62svh;min-height:430px;border-bottom:1px solid var(--slate)}
+  .stage{position:relative;top:auto;height:calc(100svh - var(--header));min-height:520px;border-bottom:1px solid var(--slate)}
   .stage-head{padding:18px 20px 0;gap:8px}
   .pill{font-size:9px;padding:4px 10px}
   .title{font-size:clamp(30px,9.4vw,46px)}
@@ -361,8 +361,7 @@ button{font:inherit;color:inherit}
   .controls{gap:6px;padding:8px 10px 12px}
   .tick button{width:30px;gap:5px}
   .ctl{width:32px;height:32px}
-  .panel{border-left:0;padding:0 22px}
-  .js .build{min-height:78svh}
+  .panel{display:none} /* phones show the cards only */
   .zoom-hint{bottom:58px}
   .sec{padding:80px 22px}
   .about,.writing,.edu,.music-in{grid-template-columns:1fr}

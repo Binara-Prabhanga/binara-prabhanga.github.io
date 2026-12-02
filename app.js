@@ -188,6 +188,7 @@
     }
 
     function measure() {
+      if (mobile()) return; // phones: cards only, switched by swipe, arrows and ticks (see go)
       const ref = refLine();
       const tops = builds.slice(0, N).map((b) => b.getBoundingClientRect().top);
       let p = 0;
@@ -258,6 +259,7 @@
 
     function go(i) {
       i = clamp(i, 0, N - 1);
+      if (mobile()) { target = i; if (reduce) { cur = target; apply(); } else kick(); return; }
       const y = i === 0 ? 0 : scrollY + builds[i].getBoundingClientRect().top - refLine() + 6;
       scrollTo({ top: Math.max(0, Math.round(y)), behavior: reduce ? 'auto' : 'smooth' });
     }
