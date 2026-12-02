@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7f8">
+<title>Binara Prabhanga | Software Engineer and Technical Writer</title>
+<meta name="description" content="Binara Prabhanga is a software engineer and technical writer in Sri Lanka who builds cloud-native backends and web apps, writes about them, and composes music.">
+<meta property="og:title" content="Binara Prabhanga | Software Engineer and Technical Writer">
+<meta property="og:description" content="Cloud-native backends, web apps, 50+ technical articles, and music.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://binaraprabhanga.is-a.dev/">
+<meta property="og:image" content="https://binaraprabhanga.is-a.dev/assets/binara.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://binaraprabhanga.is-a.dev/">
+<link rel="icon" href="assets/bp-mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Binara Prabhanga, back to top">
+    <img src="assets/bp-mark.svg" width="28" height="28" alt="">
+    <span>Binara Prabhanga</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#writing">Writing</a>
+    <a href="#music">Music</a>
+  </nav>
+  <button type="button" class="sound-btn" data-sound aria-pressed="false" aria-label="Play background music">
+    <span class="sb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sb-txt mono">Sound <b data-sound-state>off</b></span>
+  </button>
+  <audio data-theme-audio src="assets/bp-theme.mp3" loop preload="none"></audio>
+  <audio data-player-audio src="assets/bp-octave-leap.mp3" preload="metadata"></audio>
+  <a class="header-cta" href="#contact">Contact</a>
+</header>
+
+<main id="main">
+
+<!-- ============ 01 SHOWCASE: hero + selected work ============ -->
+<section class="showcase" id="top" aria-label="Introduction and selected work">
+  <div class="stage" data-stage>
+    <div class="hud" aria-hidden="true">
+      <i class="hl hv" style="left:4.5%;top:0;height:100%"></i>
+      <i class="hl hv" style="left:31%;top:16%;height:44%"></i>
+      <i class="hl hv" style="left:69%;top:36%;height:64%"></i>
+      <i class="hl hv" style="left:95.5%;top:6%;height:74%"></i>
+      <i class="hl hh" style="top:5.5%;left:42%;width:58%"></i>
+      <i class="hl hh" style="top:36%;left:0;width:22%"></i>
+      <i class="hl hh" style="top:54%;left:78%;width:22%"></i>
+      <i class="hl hh hl-floor" style="top:84%;left:2%;width:96%"></i>
+      <span class="crop crop-tl"></span><span class="crop crop-br"></span>
+      <span class="htxt h-sys">BPR/26 // PORTFOLIO.SYS<br>build 26.11 : online<br>base : colombo_lk</span>
+      <!-- [CONFIRM] DeepShield internals are generic (from its title). Replace the rows in app.js PROJECTS[1].hud with the real pipeline. -->
+      <span class="htxt h-code" data-hud>// profile · 00/06
+<i>langs   </i> <b>Go · Java · TypeScript · Python</b>
+<i>backend </i> <b>Spring Boot · Nest.js · FastAPI</b>
+<i>frontend</i> <b>React · Angular · Next.js</b>
+<i>data    </i> <b>PostgreSQL · MySQL · MongoDB</b>
+<i>cloud   </i> <b>AWS · Docker · Kubernetes</b>
+<i>ci/cd   </i> <b>GitHub Actions · GitLab · Azure</b>
+<i>writes  </i> <b>50+ technical articles</b>
+<i>status  </i> <b>online</b></span>
+      <span class="htxt h-coord">LAT 06.84 N / LON 80.00 E<br>axis : center</span>
+    </div>
+
+    <div class="stage-head">
+      <span class="pill">Software Engineer · Technical Writer</span>
+      <h1 class="title">Binara<br>Prabhanga.</h1>
+      <p class="sub">I build cloud-native backends and web apps, write about them for developer publications, and compose music on the violin.</p>
+      <div class="head-links">
+        <a class="btn btn-light" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="#writing">Read the writing</a>
+      </div>
+    </div>
+
+    <div class="plates" data-plates tabindex="0" role="region" aria-roledescription="carousel" aria-label="Binara and selected projects. Use the arrow keys to change project.">
+      <!-- Project 00 (your photo) and the six project cards are drawn by app.js from the PROJECTS data.
+           The photo is assets/binara.jpg (portrait, 3:4). The project text lives in the panel. -->
+    </div>
+
+    <p class="zoom-hint" aria-hidden="true">Tap the pin again to zoom out</p>
+
+    <div class="controls" data-controls>
+      <button type="button" class="ctl" data-prev aria-label="Previous project">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <ol class="ticks" data-ticks aria-label="Projects"></ol>
+      <button type="button" class="ctl" data-next aria-label="Next project">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </div>
+    <p class="scroll-cue mono" aria-hidden="true">Scroll to explore my work <span>↓</span></p>
+    <span class="sr" aria-live="polite" aria-atomic="true" data-live></span>
+  </div>
+
+  <div class="panel" aria-label="About me and selected projects">
+
+    <!-- PROJECT 0: you. Pins sit on the photo (positions are in app.js, PROJECTS[0]). -->
+    <article class="build build-me is-on" data-build="me" data-type="engineer" data-status="online">
+      <p class="b-count mono">About · 00 / 06</p>
+      <p class="b-kicker mono"><span class="tag">About me</span> Colombo, Sri Lanka</p>
+      <h2 class="b-name">Hello, I'm Binara.</h2>
+      <p class="b-desc">Software engineer and technical writer. I build cloud-native backends and web apps, write about them, and compose music on the violin. Tap the pin to zoom in, or keep scrolling through six projects.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">About</span><b>Engineer, writer, musician</b>
+          <ul class="subs">
+            <li><span class="p-type">Code</span><b>The engineer</b><p>Backend services in Go and Java, web front ends in React and Angular. Now an Associate Software Engineer at eArrow.</p></li>
+            <li><span class="p-type">Writing</span><b>The writer</b><p>50+ articles for developer publications such as Level Up Coding and Bits and Pieces.</p></li>
+            <li><span class="p-type">Music</span><b>The violinist</b><p>Composer and violinist who mixes Sri Lankan folk and Indian classical ideas with EDM and techno.</p></li>
+            <li><span class="p-type">Home</span><b>Home base</b><p>Colombo area, Sri Lanka. Originally from Galle.</p></li>
+          </ul></div></li>
+      </ol>
+      <a class="cta" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+    </article>
+
+    <!-- PROJECT 1 -->
+    <article class="build" id="work" data-build="deepshield" data-type="research" data-status="in_rework">
+      <!-- [CONFIRM] Public wording for DeepShield, and the demo video link when it is ready. -->
+      <p class="b-count mono">Project · 01 / 06</p>
+      <p class="b-kicker mono"><span class="tag">In rework</span> Research</p>
+      <h3 class="b-name">DeepShield</h3>
+      <p class="b-desc">A post can look convincing and still mislead. DeepShield reads text and media together, checks them against evidence, and explains how far a post can be trusted. It is a research project that I am reworking now, and a short demo video is on the way.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Reads</span><b>Text and media together</b><p>Looks at the claim and its image or video as one piece, not as separate parts.</p></div><span class="p-tech">Multimodal</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Checks</span><b>Finds evidence</b><p>Searches for sources that support or contradict the claim, so a verdict rests on evidence.</p></div><span class="p-tech">Evidence</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Rates</span><b>A trust score</b><p>Combines what it found into one score for how far the content can be trusted.</p></div><span class="p-tech">Scoring</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Explains</span><b>Shows its reasoning</b><p>Shows the evidence behind each verdict, so a person can check the reasoning.</p></div><span class="p-tech">XAI</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">Areas</p>
+        <ul class="chips"><li>Machine learning</li><li>Explainable AI</li><li>Multimodal models</li></ul>
+      </div>
+      <a class="cta" href="https://github.com/Binara-Prabhanga" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="build" data-build="jarvis" data-type="personal" data-status="in_progress">
+      <p class="b-count mono">Project · 02 / 06</p>
+      <p class="b-kicker mono"><span class="tag">In progress</span> Personal lab</p>
+      <h3 class="b-name">Project Jarvis</h3>
+      <p class="b-desc">A personal AI assistant that lives on my own PC. It is built on OpenJarvis, with a browser HUD I designed in an Iron Man style: a spinning reactor, status panels and a chat bar. I can type or talk to it, and it answers out loud. Next goal: use it from my phone.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Chat</span><b>Type to it</b><p>Type a message and a local model answers. The reactor spins faster while it thinks.</p></div><span class="p-tech">Local AI</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Voice</span><b>Talk to it</b><p>Click the reactor, speak, then click again to send. Replies are read out loud.</p></div><span class="p-tech">Speech</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Status</span><b>Live panels</b><p>Panels show server, model and voice state. Blue is idle, amber is listening, red is down.</p></div><span class="p-tech">HUD</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Next</span><b>On my phone</b><p>Planned: open the same HUD from my Android phone over a private, secure link.</p></div><span class="p-tech">Android</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">Built with</p>
+        <ul class="chips"><li>OpenJarvis</li><li>Python</li><li>FastAPI</li><li>faster-whisper</li><li>Piper</li><li>HTML + JS</li></ul>
+      </div>
+    </article>
+
+    <!-- PROJECT 3 -->
+    <article class="build" data-build="uav" data-type="research" data-status="published">
+      <p class="b-count mono">Project · 03 / 06</p>
+      <p class="b-kicker mono"><span class="tag">Published</span> IEEE ICEIEC 2025</p>
+      <h3 class="b-name">UAV Path Planning</h3>
+      <p class="b-desc">How should a drone fly when its surroundings keep changing? This research project, TraceFly, uses a genetic algorithm to plan paths in dynamic environments, and it was presented at IEEE ICEIEC 2025. My part was the live data link that lets a dashboard follow a simulated drone as it flies.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Flies</span><b>A simulated drone</b><p>A Unity simulation of a UAV flying through an environment that changes around it, with Python-based obstacle detection connected in.</p></div><span class="p-tech">Unity</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Senses</span><b>Sensor readings</b><p>GPS, IMU and LiDAR readings stream out, with logic that adapts to the bandwidth available.</p></div><span class="p-tech">Telemetry</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Plans</span><b>Finds a path</b><p>A genetic algorithm searches for a good route and updates it as conditions change.</p></div><span class="p-tech">GA</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Shows</span><b>A live dashboard</b><p>A Vite and React dashboard shows the drone&#x27;s position and sensor readings in real time.</p></div><span class="p-tech">React</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">The full stack</p>
+        <ul class="chips"><li>Unity</li><li>Python</li><li>FastAPI</li><li>Vite</li><li>React</li><li>Genetic algorithms</li></ul>
+      </div>
+      <a class="cta" href="https://github.com/Binara-Prabhanga" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a>
+    </article>
+
+    <!-- PROJECT 4 -->
+    <article class="build" data-build="eyeqtest" data-type="publication" data-status="published">
+      <p class="b-count mono">Project · 04 / 06</p>
+      <p class="b-kicker mono"><span class="tag">Published</span> Journal of Propulsion Technology, 2023</p>
+      <h3 class="b-name">EyeQTest</h3>
+      <p class="b-desc">Eye checks often mean a trip to a clinic. EyeQTest puts basic vision screening on a phone: three short tests and an eye warm-up guided by the camera. It was published as a research paper in the Journal of Propulsion Technology (2023).</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Test</span><b>Astigmatism check</b><p>A short on-screen test that checks for signs of astigmatism.</p></div><span class="p-tech">Vision</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Test</span><b>Macular degeneration check</b><p>A test that looks for early signs of macular degeneration.</p></div><span class="p-tech">Vision</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Test</span><b>Colour-blindness check</b><p>Colour plates that show whether colours are told apart.</p></div><span class="p-tech">Colour</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Train</span><b>Eye warm-up</b><p>A machine learning model tracks your face and eyes and guides a quick warm-up exercise.</p></div><span class="p-tech">ML</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">The full stack</p>
+        <ul class="chips"><li>Kotlin</li><li>Android</li><li>Firebase</li><li>Machine learning</li></ul>
+        <p class="stack-note">Vol. 44 No. 6, 2023.</p>
+      </div>
+      <a class="cta" href="https://github.com/Binara-Prabhanga" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a>
+    </article>
+
+    <!-- PROJECT 5 -->
+    <article class="build" data-build="glitz" data-type="product" data-status="live">
+      <!-- [CONFIRM] Add your exact role (founder, lead developer...) and any numbers you are happy to show. -->
+      <p class="b-count mono">Project · 05 / 06</p>
+      <p class="b-kicker mono"><span class="tag">Live</span> Product · Sri Lanka</p>
+      <h3 class="b-name">Glitz and Clicks</h3>
+      <p class="b-desc">At events, the best photos end up scattered across guests&#x27; phones. Glitz and Clicks gathers them: the organiser shares a QR code, guests scan it and upload straight from their phones, and everything lands in one shared album. AI screens the uploads and builds highlight videos.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Share</span><b>Scan a QR code</b><p>Guests open the album on their phone and upload photos and videos. No app to install.</p></div><span class="p-tech">QR · PWA</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Protect</span><b>Screens uploads</b><p>Each upload is checked automatically, and inappropriate content is flagged.</p></div><span class="p-tech">AI</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Create</span><b>Highlight videos</b><p>Turns an event&#x27;s photos into a short highlight video you can share.</p></div><span class="p-tech">Video</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Back up</span><b>Google Drive sync</b><p>Albums sync to the organiser&#x27;s Google Drive as a backup.</p></div><span class="p-tech">Drive</span></li>
+        <li class="piece" data-pin="5"><span class="num">5</span><div><span class="p-type">Keep</span><b>Albums and downloads</b><p>High-resolution storage, slideshows, and full downloads for the organiser.</p></div><span class="p-tech">Albums</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">The full stack</p>
+        <ul class="chips"><li>Next.js 14</li><li>TypeScript</li><li>Tailwind</li><li>shadcn/ui</li><li>framer-motion</li><li>AWS Lambda</li><li>Express</li><li>API Gateway</li><li>DynamoDB</li><li>S3</li><li>CloudFront</li><li>SQS</li><li>Rekognition</li><li>EventBridge</li><li>Serverless Framework</li><li>GitHub Actions</li></ul>
+        <p class="stack-note">Free for up to 100 photos per event. Paid plans from LKR 1,000.</p>
+      </div>
+      <a class="cta" href="https://glitzandclicks.com" target="_blank" rel="noopener">Visit glitzandclicks.com <span aria-hidden="true">↗</span></a>
+    </article>
+
+    <!-- PROJECT 6 -->
+    <article class="build" data-build="travelwise" data-type="web" data-status="built">
+      <p class="b-count mono">Project · 06 / 06</p>
+      <p class="b-kicker mono"><span class="tag">Built</span> Built for 99x · 2023</p>
+      <h3 class="b-name">TravelWise</h3>
+      <p class="b-desc">Planning a trip means juggling separate sites for flights, hotels and events, with manual booking errors and high costs. TravelWise brings it into one place: search, book and manage every part of a trip. A MERN stack university project, built for 99x.</p>
+      <ol class="pieces">
+        <li class="piece" data-pin="1"><span class="num">1</span><div><span class="p-type">Search</span><b>Everything in one place</b><p>Hotels, flights, transport, restaurants and special event packages from a single screen.</p></div><span class="p-tech">React</span></li>
+        <li class="piece" data-pin="2"><span class="num">2</span><div><span class="p-type">Book</span><b>Book and manage trips</b><p>Bookings update in real time, so customers and providers see the same thing.</p></div><span class="p-tech">Real time</span></li>
+        <li class="piece" data-pin="3"><span class="num">3</span><div><span class="p-type">Plan</span><b>Personal packages</b><p>Personalised travel packages and user profiles keep each customer&#x27;s trips together.</p></div><span class="p-tech">Profiles</span></li>
+        <li class="piece" data-pin="4"><span class="num">4</span><div><span class="p-type">Run</span><b>Provider and admin tools</b><p>Dashboards for service providers, remote employee management, and admin tools with secure data handling.</p></div><span class="p-tech">Dashboards</span></li>
+      </ol>
+      <div class="stack">
+        <p class="stack-title">The full stack</p>
+        <ul class="chips"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-label="Core tools">
+  <div class="ticker-track" aria-hidden="true"><span>Go</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Kotlin</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>Nest.js</span><span>Express</span><span>FastAPI</span><span>React Native</span><span>Go</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Kotlin</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>Nest.js</span><span>Express</span><span>FastAPI</span><span>React Native</span></div>
+  <div class="ticker-track rev" aria-hidden="true"><span>PostgreSQL</span><span>MySQL</span><span>MS SQL Server</span><span>MongoDB</span><span>DynamoDB</span><span>Firebase</span><span>AWS Lambda</span><span>Docker</span><span>Kubernetes</span><span>Keycloak</span><span>OpenAPI</span><span>GitHub Actions</span><span>GitLab CI/CD</span><span>Azure DevOps</span><span>RabbitMQ</span><span>Kafka</span><span>LangChain</span><span>Technical writing</span><span>PostgreSQL</span><span>MySQL</span><span>MS SQL Server</span><span>MongoDB</span><span>DynamoDB</span><span>Firebase</span><span>AWS Lambda</span><span>Docker</span><span>Kubernetes</span><span>Keycloak</span><span>OpenAPI</span><span>GitHub Actions</span><span>GitLab CI/CD</span><span>Azure DevOps</span><span>RabbitMQ</span><span>Kafka</span><span>LangChain</span><span>Technical writing</span></div>
+  <p class="sr">Go, Java, TypeScript, JavaScript, Python, Kotlin, React, Angular, Spring Boot, Node.js, Nest.js, Express, FastAPI, React Native, PostgreSQL, MySQL, MS SQL Server, MongoDB, DynamoDB, Firebase, AWS Lambda, Docker, Kubernetes, Keycloak, OpenAPI, GitHub Actions, GitLab CI/CD, Azure DevOps, RabbitMQ, Kafka, LangChain, Technical writing.</p>
+</div>
+
+<!-- ============ 02 ABOUT ============ -->
+<section class="sec sec-dots" id="about">
+  <div class="x-head mono"><span class="x-num">02</span><span>About</span><i class="x-rule"></i><span class="x-meta">profile.md</span></div>
+  <div class="about">
+    <div class="about-l">
+      <h2 class="big">Backends, front ends and the words that explain them.</h2>
+      <p>I'm a software engineer with two years of professional experience, plus research and DevOps work. Most of my time goes into backend services in Go and Java and web front ends in React and Angular.</p>
+      <p>I also write technical articles for well-known developer publications, build my own products, and teach students through my venture, Last Minute Labs. I like explaining hard ideas in a simple, fun way, as if to a five-year-old.</p>
+      <p>Outside code I compose music and play the violin.</p>
+      <ul class="roles"><li>Software engineer</li><li>Technical writer</li><li>Composer</li><li>Violinist</li></ul>
+    </div>
+    <ul class="stats" aria-label="At a glance">
+      <li class="stat"><svg viewBox="0 0 160 40" aria-hidden="true"><rect x="0" y="32" width="5" height="8" fill="currentColor" opacity="0.35"/><rect x="7" y="27" width="5" height="13" fill="currentColor" opacity="0.35"/><rect x="14" y="22" width="5" height="18" fill="currentColor" opacity="0.35"/><rect x="21" y="17" width="5" height="23" fill="currentColor" opacity="0.35"/><rect x="28" y="12" width="5" height="28" fill="currentColor" opacity="0.35"/><rect x="35" y="7" width="5" height="33" fill="currentColor" opacity="0.35"/><rect x="42" y="32" width="5" height="8" fill="currentColor" opacity="0.35"/><rect x="49" y="27" width="5" height="13" fill="currentColor" opacity="0.35"/><rect x="56" y="22" width="5" height="18" fill="currentColor" opacity="0.35"/><rect x="63" y="17" width="5" height="23" fill="currentColor" opacity="0.35"/><rect x="70" y="12" width="5" height="28" fill="currentColor" opacity="0.35"/><rect x="77" y="7" width="5" height="33" fill="currentColor" opacity="0.35"/><rect x="84" y="32" width="5" height="8" fill="currentColor" opacity="0.35"/><rect x="91" y="27" width="5" height="13" fill="currentColor" opacity="0.35"/><rect x="98" y="22" width="5" height="18" fill="currentColor" opacity="0.35"/><rect x="105" y="17" width="5" height="23" fill="currentColor" opacity="0.85"/><rect x="112" y="12" width="5" height="28" fill="currentColor" opacity="0.85"/><rect x="119" y="7" width="5" height="33" fill="currentColor" opacity="0.85"/><rect x="126" y="32" width="5" height="8" fill="currentColor" opacity="0.85"/><rect x="133" y="27" width="5" height="13" fill="currentColor" opacity="0.85"/><rect x="140" y="22" width="5" height="18" fill="currentColor" opacity="0.85"/><rect x="147" y="17" width="5" height="23" fill="currentColor" opacity="0.85"/><rect x="154" y="12" width="5" height="28" fill="currentColor" opacity="0.85"/></svg><b>2 yrs</b><span class="mono">Professional experience</span></li>
+      <li class="stat"><svg viewBox="0 0 160 40" aria-hidden="true"><rect x="0" y="0" width="150" height="3" fill="currentColor" opacity="0.8"/><rect x="0" y="8" width="120" height="3" fill="currentColor" opacity="0.68"/><rect x="0" y="16" width="138" height="3" fill="currentColor" opacity="0.56"/><rect x="0" y="24" width="96" height="3" fill="currentColor" opacity="0.44000000000000006"/><rect x="0" y="32" width="110" height="3" fill="currentColor" opacity="0.32000000000000006"/></svg><b>50+</b><span class="mono">Articles published</span></li>
+      <li class="stat"><svg viewBox="0 0 160 40" aria-hidden="true"><rect x="2" y="2" width="28" height="36" fill="none" stroke="currentColor"/><rect x="40" y="2" width="28" height="36" fill="none" stroke="currentColor" opacity=".6"/><path d="M8 12H24M8 20H24M8 28H18M46 12H62M46 20H62M46 28H56" stroke="currentColor" opacity=".6"/></svg><b>2</b><span class="mono">Research publications</span></li>
+      <li class="stat"><svg viewBox="0 0 160 40" aria-hidden="true"><path d="M16 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M36 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M56 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M76 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M96 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M116 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M136 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="currentColor" stroke="currentColor"/><path d="M156 6l8 4.6v9.2l-8 4.6-8-4.6v-9.2z" fill="none" stroke="currentColor"/></svg><b>13</b><span class="mono">AWS courses, badges and tests</span></li>
+    </ul>
+  </div>
+  <dl class="spec">
+    <div><dt class="mono">Now</dt><dd>Associate Software Engineer, eArrow</dd></div>
+    <div><dt class="mono">Base</dt><dd>Colombo area, Sri Lanka</dd></div>
+    <div><dt class="mono">Core</dt><dd>Go, Java, TypeScript, React, Angular</dd></div>
+    <div><dt class="mono">Languages</dt><dd>English, Sinhala</dd></div>
+    <div><dt class="mono">Beyond code</dt><dd>Composer, violinist and chess player</dd></div>
+  </dl>
+</section>
+
+<!-- ============ 03 EXPERIENCE ============ -->
+<section class="sec" id="experience">
+  <div class="x-head mono"><span class="x-num">03</span><span>Experience</span><i class="x-rule"></i><span class="x-meta">git log --career</span></div>
+  <h2 class="big big-wide">Where I've built.</h2>
+  <ol class="timeline">
+    <li class="job is-now"><span class="job-node mono">01</span><article class="job-card"><header class="job-top"><div><h3>Associate Software Engineer</h3><p class="job-co">eArrow</p></div><p class="job-when mono">Jun 2026 — Now<br><span>Nugegoda</span></p></header><div class="job-body"><ul class="job-list"><li>Design and build a large multi-tenant HR and Payroll SaaS on a microservices architecture, from ERD and API design through implementation to end-to-end testing.</li><li>Build backend microservices and REST APIs in Go, document them with OpenAPI, and use Keycloak for authentication.</li><li>Design database schemas and write efficient, safe SQL across PostgreSQL, MySQL and MongoDB.</li><li>Build reliable integrations between services, write unit and integration tests, and troubleshoot and fix issues in existing services.</li><li>Support Angular front-end integration with the REST APIs, maintain API documentation and review code with the team.</li></ul><ul class="chips job-chips"><li>Go</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Microservices</li><li>REST</li><li>OpenAPI</li><li>Keycloak</li><li>Angular</li><li>TypeScript</li><li>Postman</li><li>Git</li><li>GitLab CI/CD</li></ul></div></article></li>
+    <li class="job"><span class="job-node mono">02</span><article class="job-card"><header class="job-top"><div><h3>Technical Writer</h3><p class="job-co">Enlear</p></div><p class="job-when mono">Sep 2022 — Oct 2026<br><span>Remote contract</span></p></header><div class="job-body">
+      <!-- [CONFIRM] LinkedIn lists only the title, dates and contract type. Add what you wrote and any numbers you want to show. -->
+      <ul class="job-list"><li>Wrote technical content for developers on a remote contract, over more than four years.</li></ul><ul class="chips job-chips"><li>Technical writing</li><li>Cloud</li><li>AI</li></ul></div></article></li></ul></div></article></li>
+    <li class="job"><span class="job-node mono">03</span><article class="job-card"><header class="job-top"><div><h3>Associate Software Engineer</h3><p class="job-co">Legacy Health LLC</p></div><p class="job-when mono">Jul 2025 — May 2026<br><span>Remote and on-site</span></p></header><div class="job-body"><p class="job-sub mono">Associate Jan 2026 to May 2026 · Intern Jul 2025 to Jan 2026</p><ul class="job-list"><li>Backend work on a large internal Revenue Cycle Management system on microservices, with Java Spring Boot and MS SQL Server.</li><li>React front-end work with REST API integration, and some React Native.</li><li>Agile team with CI/CD on Azure DevOps.</li></ul><ul class="chips job-chips"><li>Java</li><li>Spring Boot</li><li>MS SQL Server</li><li>React</li><li>React Native</li><li>Azure DevOps</li></ul></div></article></li>
+    <li class="job"><span class="job-node mono">04</span><article class="job-card"><header class="job-top"><div><h3>Software Engineering Trainee</h3><p class="job-co">99x</p></div><p class="job-when mono">Oct 2023 — Apr 2024<br><span>Trainee</span></p></header><div class="job-body"><ul class="job-list"><li>Integrated three third-party CRM systems into a microservice platform using Node.js, TypeScript, PostgreSQL and RabbitMQ, with n8n for data mapping and automation, Keycloak for sign-in, Kubernetes for running the services and Jest and Ajv for testing.</li><li>Built an Interns Management System with React, Nest.js and MongoDB.</li></ul><ul class="chips job-chips"><li>Node.js</li><li>TypeScript</li><li>RabbitMQ</li><li>PostgreSQL</li><li>n8n</li><li>Jest</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li></ul></div></article></li>
+  </ol>
+</section>
+
+<!-- ============ 04 ARCHIVE ============ -->
+<section class="sec sec-dark sec-grid" id="more">
+  <div class="x-head mono"><span class="x-num">04</span><span>Research and earlier work</span><i class="x-rule"></i><span class="x-meta">/archive</span></div>
+  <h2 class="big big-wide">More from the archive.</h2>
+  <div class="bento">
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="g-l" d="M14 66 Q64 20 114 66 Q64 112 14 66Z"/><circle class="g-l" cx="64" cy="66" r="21"/><circle class="g-f" cx="64" cy="66" r="8"/><path class="g-l g-d" d="M64 10V30M64 102V122M18 28l11 11M110 28l-11 11"/><text class="g-ch" x="150" y="44" font-size="30">E</text><text class="g-ch" x="150" y="72" font-size="20">F P</text><text class="g-ch" x="150" y="94" font-size="13">T O Z</text><text class="g-ch" x="150" y="112" font-size="9">L P E D</text></svg></div><div class="bc-body"><p class="bc-k mono">Publication · 2023</p><h3>EyeQTest</h3><p>A mobile app for vision assessment with tests for astigmatism, macular degeneration and colour blindness, plus an ML-driven eye warm-up that uses face and eye tracking.</p><p class="bc-src mono">Journal of Propulsion Technology, Vol. 44 No. 6</p><ul class="chips chips-dark"><li>Kotlin</li><li>Firebase</li><li>ML</li></ul></div></article>
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="g-l g-d" d="M12 108 C56 108 52 44 100 54 S168 98 228 30"/><circle class="g-l" cx="70" cy="78" r="14"/><circle class="g-l" cx="152" cy="46" r="11"/><rect class="g-f" x="9" y="105" width="7" height="7"/><rect class="g-f" x="97" y="51" width="7" height="7"/><rect class="g-f" x="225" y="27" width="7" height="7"/><g transform="translate(160 86)"><path class="g-l" d="M-9-9L9 9M9-9L-9 9"/><circle class="g-f" r="3"/></g><text class="g-t" x="12" y="124">START</text><text class="g-t" x="196" y="20">GOAL</text></svg></div><div class="bc-body"><p class="bc-k mono">Publication · 2025</p><h3>Genetic Algorithm UAV Path Planning</h3><p>Path planning for drones in dynamic environments. I built the real-time telemetry pipeline between a Unity simulation, a FastAPI backend and a React front end.</p><p class="bc-src mono">IEEE ICEIEC 2025</p><ul class="chips chips-dark"><li>Unity</li><li>FastAPI</li><li>React</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><g class="g-f"><circle cx="44" cy="40" r="4"/><circle cx="58" cy="56" r="4"/><circle cx="70" cy="36" r="4"/><circle cx="82" cy="62" r="4"/><circle cx="52" cy="76" r="4"/><circle cx="96" cy="44" r="4"/><circle cx="66" cy="86" r="4"/></g><g class="g-l"><circle cx="150" cy="94" r="4"/><circle cx="166" cy="76" r="4"/><circle cx="182" cy="100" r="4"/><circle cx="196" cy="70" r="4"/><circle cx="158" cy="60" r="4"/><circle cx="206" cy="92" r="4"/><circle cx="176" cy="52" r="4"/></g><path class="g-l g-d" d="M96 118 L150 10"/><text class="g-t" x="14" y="122">BENIGN</text><text class="g-t" x="170" y="122">MALIGNANT</text></svg></div><div class="bc-body"><p class="bc-k mono">Machine learning</p><h3>Breast Cancer Classification</h3><p>Predicts benign or malignant cases and compares Random Forest, Logistic Regression, KNN and SVM, tuned with GridSearchCV.</p><ul class="chips chips-dark"><li>Python</li><li>NumPy</li><li>scikit-learn</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="g-l" d="M40 22L120 30M40 22L120 65M40 22L120 100M40 48L120 30M40 48L120 65M40 48L120 100M40 74L120 30M40 74L120 65M40 74L120 100M40 100L120 30M40 100L120 65M40 100L120 100M120 30L200 48M120 30L200 82M120 65L200 48M120 65L200 82M120 100L200 48M120 100L200 82" opacity=".45"/><circle class="g-f" cx="40" cy="22" r="5"/><circle class="g-f" cx="40" cy="48" r="5"/><circle class="g-f" cx="40" cy="74" r="5"/><circle class="g-f" cx="40" cy="100" r="5"/><circle class="g-f" cx="120" cy="30" r="5"/><circle class="g-f" cx="120" cy="65" r="5"/><circle class="g-f" cx="120" cy="100" r="5"/><circle class="g-f" cx="200" cy="48" r="5"/><circle class="g-f" cx="200" cy="82" r="5"/><text class="g-t" x="14" y="124">INPUT</text><text class="g-t" x="100" y="124">LAYERS</text><text class="g-t" x="180" y="124">CLASS</text></svg></div><div class="bc-body"><p class="bc-k mono">Deep learning · 2024</p><h3>Skin Cancer Classifier</h3><p>Four deep learning approaches to skin cancer detection from images: a custom CNN, a pre-trained CNN with transfer learning, an autoencoder with a CNN, and a CNN plus SVM stacked ensemble.</p><ul class="chips chips-dark"><li>CNN</li><li>Transfer learning</li><li>Autoencoder</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><rect class="g-l" x="22" y="22" width="58" height="82"/><path class="g-l" d="M32 40H70M32 52H70M32 64H58M32 76H66M32 88H52"/><path class="g-l" d="M92 62H130M124 56l6 6-6 6"/><rect class="g-l" x="142" y="24" width="82" height="30" rx="3"/><rect class="g-f" x="152" y="35" width="52" height="3"/><rect class="g-f" x="152" y="42" width="34" height="3"/><rect class="g-l g-d" x="142" y="70" width="82" height="34" rx="3"/><rect class="g-f" x="152" y="82" width="60" height="3"/><rect class="g-f" x="152" y="90" width="40" height="3"/></svg></div><div class="bc-body"><p class="bc-k mono">AI · RAG</p><h3>Document Q&amp;A Bot</h3><p>A conversational chatbot that answers questions about uploaded documents using retrieval-augmented generation. Prototyped on OpenAI, then moved to Google Gemini Pro for quota, cost and scalability, built with LangChain.</p><ul class="chips chips-dark"><li>RAG</li><li>LangChain</li><li>Gemini Pro</li><li>OpenAI</li></ul></div></article>
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><rect class="g-l" x="10" y="38" width="62" height="44"/><rect class="g-f" x="20" y="50" width="30" height="3"/><rect class="g-f" x="20" y="58" width="20" height="3"/><path class="g-l" d="M76 60H92M86 54l6 6-6 6"/><rect class="g-l" x="96" y="38" width="62" height="44"/><rect class="g-l g-d" x="106" y="48" width="18" height="24"/><rect class="g-l g-d" x="128" y="48" width="18" height="24"/><path class="g-l" d="M162 60H178M172 54l6 6-6 6"/><rect class="g-l" x="182" y="38" width="48" height="44"/><path class="g-l" d="M194 70l10-14 10 14M204 56V48"/><text class="g-t" x="14" y="104">PUSH</text><text class="g-t" x="100" y="104">BUILD</text><text class="g-t" x="190" y="104">EC2</text><text class="g-t" x="14" y="122">GITHUB ACTIONS · DOCKER</text></svg></div><div class="bc-body"><p class="bc-k mono">Cloud · DevOps · 2025</p><h3>NetBooking</h3><p>A cloud-based authentication microservice in a modular microservice design. It runs in Docker containers on AWS EC2 and ships through GitHub Actions, with secrets kept in GitHub Secrets and code checked by SonarCloud and Snyk.</p><ul class="chips chips-dark"><li>Node.js</li><li>MongoDB</li><li>Docker</li><li>AWS EC2</li><li>GitHub Actions</li></ul></div></article>
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="g-l" d="M120 10L176 30V68C176 94 150 112 120 122C90 112 64 94 64 68V30Z"/><path class="g-l g-d" d="M96 66L114 84L148 46"/><path class="g-l" d="M20 40H56M20 56H48M184 40H220M192 56H220" opacity=".5"/><text class="g-t" x="14" y="124">OWASP ZAP</text></svg></div><div class="bc-body"><p class="bc-k mono">Security · 2024</p><h3>AcademyNet</h3><p>A web application security assessment of a learning platform with OWASP ZAP. It found hash disclosure, insecure headers, a permissive CSP, CORS misconfiguration and error leakage, and fixed them with secure headers, Google OAuth 2.0, better error handling and a stricter CSP.</p><ul class="chips chips-dark"><li>OWASP ZAP</li><li>OAuth 2.0</li><li>CSP</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><circle class="g-l" cx="120" cy="66" r="30"/><path class="g-l" d="M104 54C116 46 134 48 142 60M100 72C114 80 132 80 142 72" opacity=".6"/><ellipse class="g-l g-d" cx="120" cy="66" rx="66" ry="14" transform="rotate(-18 120 66)"/><g class="g-f"><rect x="24" y="22" width="4" height="4"/><rect x="200" y="30" width="4" height="4"/><rect x="40" y="100" width="4" height="4"/><rect x="196" y="104" width="4" height="4"/><rect x="170" y="14" width="3" height="3"/><rect x="70" y="16" width="3" height="3"/></g><text class="g-t" x="14" y="124">NASA APIS</text></svg></div><div class="bc-body"><p class="bc-k mono">Web · 2024</p><h3>NASA App</h3><p>A space exploration web app on live NASA public APIs: missions, images and astronomy data in a responsive interface. Hosted on AWS S3 and deployed with GitHub Actions.</p><ul class="chips chips-dark"><li>React.js</li><li>NASA APIs</li><li>AWS S3</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><rect class="g-l" x="30" y="22" width="30" height="18"/><rect class="g-f" opacity=".55" x="66" y="22" width="30" height="18"/><rect class="g-l" x="102" y="22" width="30" height="18"/><rect class="g-l" x="138" y="22" width="30" height="18"/><rect class="g-l" x="174" y="22" width="30" height="18"/><rect class="g-l" x="30" y="46" width="30" height="18"/><rect class="g-f" opacity=".55" x="66" y="46" width="30" height="18"/><rect class="g-l" x="102" y="46" width="30" height="18"/><rect class="g-f" opacity=".55" x="138" y="46" width="30" height="18"/><rect class="g-l" x="174" y="46" width="30" height="18"/><rect class="g-f" opacity=".55" x="30" y="70" width="30" height="18"/><rect class="g-l" x="66" y="70" width="30" height="18"/><rect class="g-f" opacity=".55" x="102" y="70" width="30" height="18"/><rect class="g-l" x="138" y="70" width="30" height="18"/><rect class="g-l" x="174" y="70" width="30" height="18"/><rect class="g-l" x="30" y="94" width="30" height="18"/><rect class="g-l" x="66" y="94" width="30" height="18"/><rect class="g-l" x="102" y="94" width="30" height="18"/><rect class="g-l" x="138" y="94" width="30" height="18"/><rect class="g-f" opacity=".55" x="174" y="94" width="30" height="18"/><text class="g-t" x="30" y="124">MON</text><text class="g-t" x="102" y="124">WED</text><text class="g-t" x="174" y="124">FRI</text></svg></div><div class="bc-body"><p class="bc-k mono">Backend · 2024</p><h3>Timetable App</h3><p>A timetable management system on Express.js and MongoDB with CRUD for courses, timetables, bookings, rooms, resources and users. Swagger docs, Jest unit tests and Artillery performance tests.</p><ul class="chips chips-dark"><li>Express.js</li><li>MongoDB</li><li>Swagger</li><li>Jest</li></ul></div></article>
+    <article class="bc"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><rect class="g-l" x="86" y="8" width="68" height="114" rx="10"/><path class="g-l" d="M108 15H132"/><rect class="g-l" x="96" y="28" width="48" height="16"/><rect class="g-f" x="101" y="34" width="22" height="3"/><rect class="g-l" x="96" y="50" width="48" height="16"/><rect class="g-f" x="101" y="56" width="30" height="3"/><rect class="g-l" x="96" y="72" width="48" height="16"/><rect class="g-f" x="101" y="78" width="18" height="3"/><rect class="g-f" x="100" y="100" width="40" height="12" rx="6"/></svg></div><div class="bc-body"><p class="bc-k mono">Mobile · UX</p><h3>Task Buddy</h3><p>An on-demand services app for Android, shaped by design-thinking research and designed in Figma.</p><ul class="chips chips-dark"><li>Kotlin</li><li>Figma</li></ul></div></article>
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="g-l" d="M8 112H232"/><path class="g-l g-d" d="M26 96 L84 52 L140 82 L206 34"/><g class="g-f"><circle cx="26" cy="96" r="5"/><circle cx="84" cy="52" r="5"/><circle cx="140" cy="82" r="5"/><circle cx="206" cy="34" r="5"/></g><g class="g-l"><circle cx="84" cy="52" r="11"/><circle cx="206" cy="34" r="11"/></g><text class="g-t" x="14" y="126">MONGODB</text><text class="g-t" x="96" y="126">EXPRESS</text><text class="g-t" x="160" y="126">REACT</text><text class="g-t" x="204" y="126">NODE</text></svg></div><div class="bc-body"><p class="bc-k mono">Web · built for 99x</p><h3>TravelWise</h3><p>A MERN travel management system: search and book hotels, flights, transport, restaurants and event packages, with provider dashboards and real-time booking updates.</p><ul class="chips chips-dark"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul></div></article>
+    <article class="bc w3"><div class="bc-art"><svg viewBox="0 0 240 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><rect x="20" y="10" width="30" height="20" fill="#fff" fill-opacity="0.1"/><rect x="54" y="10" width="30" height="20" fill="#fff" fill-opacity="0.15"/><rect x="88" y="10" width="30" height="20" fill="#fff" fill-opacity="0.3"/><rect x="122" y="10" width="30" height="20" fill="#fff" fill-opacity="0.5"/><rect x="156" y="10" width="30" height="20" fill="#fff" fill-opacity="0.7"/><rect x="20" y="34" width="30" height="20" fill="#fff" fill-opacity="0.12"/><rect x="54" y="34" width="30" height="20" fill="#fff" fill-opacity="0.2"/><rect x="88" y="34" width="30" height="20" fill="#fff" fill-opacity="0.4"/><rect x="122" y="34" width="30" height="20" fill="#fff" fill-opacity="0.6"/><rect x="156" y="34" width="30" height="20" fill="#fff" fill-opacity="0.8"/><rect x="20" y="58" width="30" height="20" fill="#fff" fill-opacity="0.1"/><rect x="54" y="58" width="30" height="20" fill="#fff" fill-opacity="0.25"/><rect x="88" y="58" width="30" height="20" fill="#fff" fill-opacity="0.45"/><rect x="122" y="58" width="30" height="20" fill="#fff" fill-opacity="0.7"/><rect x="156" y="58" width="30" height="20" fill="#fff" fill-opacity="0.9"/><rect x="20" y="82" width="30" height="20" fill="#fff" fill-opacity="0.08"/><rect x="54" y="82" width="30" height="20" fill="#fff" fill-opacity="0.18"/><rect x="88" y="82" width="30" height="20" fill="#fff" fill-opacity="0.35"/><rect x="122" y="82" width="30" height="20" fill="#fff" fill-opacity="0.55"/><rect x="156" y="82" width="30" height="20" fill="#fff" fill-opacity="0.75"/><rect x="20" y="106" width="30" height="20" fill="#fff" fill-opacity="0.06"/><rect x="54" y="106" width="30" height="20" fill="#fff" fill-opacity="0.12"/><rect x="88" y="106" width="30" height="20" fill="#fff" fill-opacity="0.22"/><rect x="122" y="106" width="30" height="20" fill="#fff" fill-opacity="0.4"/><rect x="156" y="106" width="30" height="20" fill="#fff" fill-opacity="0.6"/><path class="g-l g-d" d="M16 120 L192 4"/><text class="g-t" x="196" y="22">HIGH</text><text class="g-t" x="196" y="116">LOW</text></svg></div><div class="bc-body"><p class="bc-k mono">Dissertation</p><h3>Human reliability on construction sites</h3><p>A human reliability analysis using the CREAM method on high-risk activities at Sri Lankan construction sites. I am now turning it into a journal paper.</p><ul class="chips chips-dark"><li>CREAM</li><li>Risk analysis</li></ul></div></article>
+  </div>
+</section>
+
+<!-- ============ 05 WRITING ============ -->
+<section class="sec sec-dots" id="writing">
+  <div class="x-head mono"><span class="x-num">05</span><span>Writing</span><i class="x-rule"></i><span class="x-meta">binaraprabhanga.medium.com</span></div>
+  <div class="writing">
+    <div class="writing-l">
+      <p class="numeral" aria-hidden="true">50+</p>
+      <h2 class="big">Articles in plain English.</h2>
+      <p class="lead">Since 2021 I've written technical content about cloud, backends and AI for developer publications. I write for public knowledge, in simple, clear English.</p>
+      <p class="lead">I'm open to part-time work: technical articles, blog posts, SEO content and documentation.</p>
+      <a class="btn btn-dark" href="https://binaraprabhanga.medium.com/" target="_blank" rel="noopener">Read on Medium <span aria-hidden="true">↗</span></a>
+      <ul class="offer" aria-label="What I write">
+        <li><span class="mono">01</span><b>Technical articles</b></li>
+        <li><span class="mono">02</span><b>Blog posts</b></li>
+        <li><span class="mono">03</span><b>SEO content</b></li>
+        <li><span class="mono">04</span><b>Documentation</b></li>
+      </ul>
+    </div>
+    <div class="writing-r">
+      <p class="list-title mono">Published in</p>
+      <ul class="pubwall">
+        <li>Bits and Pieces<span class="mono">01</span></li><li>Cloud Native Daily<span class="mono">02</span></li><li>JavaScript in Plain English<span class="mono">03</span></li>
+        <li>Level Up Coding<span class="mono">04</span></li><li>AWS Fullstack<span class="mono">05</span></li><li>Syncfusion<span class="mono">06</span></li>
+        <li>Courier<span class="mono">07</span></li><li>Dynobase<span class="mono">08</span></li><li>UseCSV<span class="mono">09</span></li>
+      </ul>
+      <!-- [CONFIRM] Featured articles: pick 3 to 6 and add them here as <a> cards with title, publication and link. -->
+      <p class="list-title mono topics-t">Recent and next</p>
+      <ul class="topics">
+        <li><span class="mono">Recent · Nov 2026</span><b><a href="https://lnkd.in/gyTycFmi" target="_blank" rel="noopener">Build Your First AI Agent with Strands Agents in Under 30 Lines</a></b><p>An agent is a model, a few tools and a loop. A working agent in 28 lines of Python, and where Strands fits next to Amazon Bedrock AgentCore.</p></li>
+        <li><span class="mono">Published</span><b><a href="https://lnkd.in/du7-Qrik" target="_blank" rel="noopener">Amazon Bedrock AgentCore Explained for Developers</a></b><p>What AgentCore is, its core components, the production side of running agents, and when it makes sense to use it.</p></li>
+        <li><span class="mono">Recent · 1 Nov 2026</span><b>AWS for beginners</b><p>A beginner article on AWS.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 MUSIC ============ -->
+<section class="music" id="music">
+  <div class="music-in">
+    <div class="music-text">
+      <div class="x-head mono on-dark"><span class="x-num">06</span><span>Music</span><i class="x-rule"></i><span class="x-meta">composer · violinist</span></div>
+      <h2 class="big">Ragas, violin and a bassline.</h2>
+      <p>I love Sri Lankan folk music and Indian classical music, and I experiment with them alongside EDM and techno. I make tracks that mix folk melodies and raga ideas with electronic sound.</p>
+      <p>I bring raga ideas, like thaat, vadi and samvadi, pakad, and komal and tivra notes, into AI music tools such as Suno and Udio. My style is instrumental, with wordless vocals as texture and a clear build to a climax.</p>
+      <a class="cta cta-listen" href="https://on.soundcloud.com/iiORLYL4dIr2oISM88" target="_blank" rel="noopener">Listen more on SoundCloud <span aria-hidden="true">↗</span></a>
+      <!-- [CONFIRM] Violin level and years. -->
+    </div>
+    <div class="music-plate" data-plate>
+      <div class="mp-head mono"><span>BPR/MUSIC</span><span>Listen · play</span></div>
+      <div class="mp-tabs" role="tablist" aria-label="Music player">
+        <button type="button" class="mp-tab is-on" role="tab" id="tab-player" aria-selected="true" aria-controls="pane-player" data-tab="player"><span aria-hidden="true">&#9654;</span> Player</button>
+        <button type="button" class="mp-tab" role="tab" id="tab-keys" aria-selected="false" aria-controls="pane-keys" data-tab="keys" tabindex="-1"><span aria-hidden="true">&#9834;</span> Keyboard</button>
+      </div>
+
+      <div class="mp-pane" role="tabpanel" id="pane-player" aria-labelledby="tab-player" data-pane="player">
+        <div class="np">
+          <svg class="np-cover" viewBox="0 0 120 120" role="img" aria-label="Octave Leap cover art: a note leaping up an octave">
+            <rect width="120" height="120" fill="#15191e"/>
+            <g stroke="#fff" stroke-opacity=".12"><path d="M0 30H120M0 60H120M0 90H120M30 0V120M60 0V120M90 0V120"/></g>
+            <rect x="22" y="82" width="14" height="14" fill="#fff"/>
+            <rect x="82" y="24" width="14" height="14" fill="#8fe3b0"/>
+            <path d="M36 86 C 40 18, 78 12, 86 36" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+            <path d="M80 33 L87 40 L92 31" fill="none" stroke="#fff" stroke-width="2"/>
+            <text x="14" y="112" fill="#fff" fill-opacity=".7" font-family="monospace" font-size="9" letter-spacing="1.5">8VA · BPR</text>
+          </svg>
+          <div class="np-meta">
+            <p class="np-k mono"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span data-np-state>Single</span></p>
+            <h3 class="np-title">Octave Leap</h3>
+            <p class="np-artist">Binara Prabhanga</p>
+          </div>
+        </div>
+        <div class="wf" data-wf aria-hidden="true"></div>
+        <div class="seekrow">
+          <span class="mono" data-t-now>0:00</span>
+          <input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek" data-seek>
+          <span class="mono" data-t-len>0:00</span>
+        </div>
+        <div class="pctl">
+          <button type="button" class="tbtn tb-rep" data-repeat aria-pressed="false" aria-label="Repeat this song"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 11V9a3 3 0 0 1 3-3h10m0 0l-3-3m3 3l-3 3M19 13v2a3 3 0 0 1-3 3H6m0 0l3 3m-3-3l3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="pctl-main">
+            <button type="button" class="sk10" data-skip="-10" aria-label="Back 10 seconds"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.7 9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 1.5L7.5 5 12 8.5z" fill="currentColor"/><text x="12" y="15.5" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor" font-family="sans-serif">10</text></svg></button>
+            <button type="button" class="pbtn" data-play aria-label="Play Octave Leap"><svg class="i-play" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg><svg class="i-spin" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="30 22" stroke-linecap="round"/></svg></button>
+            <button type="button" class="sk10" data-skip="10" aria-label="Forward 10 seconds"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5a7 7 0 1 0 6.7 9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 1.5L16.5 5 12 8.5z" fill="currentColor"/><text x="12" y="15.5" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor" font-family="sans-serif">10</text></svg></button>
+          </div>
+          <div class="vol">
+            <button type="button" class="tbtn" data-mute aria-pressed="false" aria-label="Mute"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="v-w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="v-x" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+            <input class="seek" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume" data-vol>
+          </div>
+        </div>
+      </div>
+
+      <div class="mp-pane" role="tabpanel" id="pane-keys" aria-labelledby="tab-keys" data-pane="keys" hidden>
+        <p class="mp-label mono">Play it · C4 to C6</p>
+        <div class="piano" data-piano role="group" aria-label="Piano keyboard, two octaves. Click, tap or drag across the keys, or use your computer keyboard."></div>
+        <div class="pn-bar">
+          <button type="button" class="pn-penta is-on" data-penta aria-pressed="true"><i aria-hidden="true"></i> Highlight E♭ pentatonic notes</button>
+        </div>
+        <p class="mp-tip mono">Computer keys: Z X C V B N M · and Q W E R T Y U I · with S D G H J and 2 3 5 6 7 for the black keys</p>
+      </div>
+      <p class="mp-label mono">Genres I make</p>
+      <ul class="chips chips-dark"><li>Sinhala Folk</li><li>Hip Hop</li><li>Classical</li><li>EDM</li><li>Techno</li></ul>
+    </div>
+  </div>
+  <ol class="flow" aria-label="How a track is made">
+    <li><span class="mono">01</span><b>Raga and scale theory</b><p>Thaat, vadi and samvadi, pakad, komal and tivra notes.</p></li>
+    <li><span class="mono">02</span><b>Melody to MIDI</b><p>A traditional tune is written out and turned into MIDI.</p></li>
+    <li><span class="mono">03</span><b>AI music tools</b><p>Suno and Udio, guided by the raga rules.</p></li>
+    <li><span class="mono">04</span><b>EDM and techno</b><p>Instrumental, wordless vocals as texture, a clear climax.</p></li>
+  </ol>
+</section>
+
+<!-- ============ 07 CHESS ============ -->
+<section class="sec sec-dots chess" id="chess">
+  <div class="x-head mono"><span class="x-num">07</span><span>Chess</span><i class="x-rule"></i><span class="x-meta">for the love of it</span></div>
+  <div class="chess-in">
+    <div class="chess-text">
+      <h2 class="big">Always thinking a few moves ahead.</h2>
+      <p>I'm an enthusiastic chess player. I play for the love of the game, for the quiet focus, and for the way a position keeps teaching you something new.</p>
+      <!-- [CONFIRM] Optional: your chess.com or Lichess profile link, a favourite opening, a favourite player. No rating is shown on purpose. -->
+      <ul class="chess-pts">
+        <li><span class="mono">01</span><b>Plan before you move</b><p>Think through the next few steps before touching a piece. I do the same before I write code.</p></li>
+        <li><span class="mono">02</span><b>Weigh the trade-offs</b><p>Every move gives something up. So does every design choice.</p></li>
+        <li><span class="mono">03</span><b>Review the game</b><p>The mistakes teach the most, in chess and in a code review.</p></li>
+      </ul>
+    </div>
+    <figure class="chess-board">
+      <div class="cg-play">
+        <div class="cg-wrap"><div class="cg" data-chess role="application" aria-label="Chess board. Click or drag a piece to move it."></div></div>
+        <aside class="op-panel" aria-label="Popular openings">
+          <p class="op-h mono">Openings · tap to watch</p>
+          <ul class="op-list" data-openings></ul>
+        </aside>
+      </div>
+      <div class="cg-bar">
+        <span class="cg-status mono" data-chess-status aria-live="polite">White to move</span>
+        <button type="button" class="cg-btn" data-chess-undo>Undo</button>
+        <button type="button" class="cg-btn cg-hot" data-chess-reset aria-label="Reset the board to the starting position"><span aria-hidden="true">&#8634;</span> Reset board</button>
+      </div>
+      <figcaption class="mono">Click or drag a piece · pick an opening to see it played · Reset starts a fresh game</figcaption>
+      <noscript><p>The playable board needs JavaScript.</p></noscript>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 08 TOOLKIT + TRAINING ============ -->
+<section class="sec" id="skills">
+  <div class="x-head mono"><span class="x-num">08</span><span>Toolkit and training</span><i class="x-rule"></i><span class="x-meta">spec.sheet</span></div>
+  <h2 class="big big-wide">The spec sheet.</h2>
+  <div class="kit">
+    <div class="kit-t"><p class="kit-n mono">01</p><h3 class="mono">Languages</h3><ul class="chips chips-kit"><li>Go</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>Kotlin</li><li>Python</li><li>C</li></ul></div>
+    <div class="kit-t"><p class="kit-n mono">02</p><h3 class="mono">Frameworks</h3><ul class="chips chips-kit"><li>Spring Boot</li><li>Angular</li><li>React</li><li>Node.js</li><li>Nest.js</li><li>Express</li><li>FastAPI</li><li>React Native</li></ul></div>
+    <div class="kit-t"><p class="kit-n mono">03</p><h3 class="mono">Databases</h3><ul class="chips chips-kit"><li>PostgreSQL</li><li>MySQL</li><li>MS SQL Server</li><li>MongoDB</li><li>DynamoDB</li><li>Firebase</li></ul></div>
+    <div class="kit-t kit-2"><p class="kit-n mono">04</p><h3 class="mono">Cloud and DevOps</h3><ul class="chips chips-kit"><li>AWS (EC2, S3, Lambda, serverless)</li><li>Docker</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>GitHub Actions</li><li>Azure DevOps</li><li>SonarCloud</li><li>Nginx</li></ul></div>
+    <div class="kit-t"><p class="kit-n mono">05</p><h3 class="mono">Tools</h3><ul class="chips chips-kit"><li>Keycloak</li><li>OpenAPI</li><li>Swagger</li><li>Postman</li><li>RabbitMQ</li><li>Kafka</li><li>Stripe</li><li>Git</li><li>Jest</li><li>Artillery</li><li>n8n</li><li>Snyk</li><li>OWASP ZAP</li><li>Figma</li><li>Unity</li></ul></div>
+    <div class="kit-t"><p class="kit-n mono">06</p><h3 class="mono">AI and ML</h3><ul class="chips chips-kit"><li>Classification models</li><li>Deep learning (CNNs)</li><li>RAG chatbots</li><li>LangChain</li><li>Prompt engineering</li><li>LLM APIs (Gemini, OpenAI)</li></ul></div>
+    <div class="kit-t"><p class="kit-n mono">07</p><h3 class="mono">Also</h3><ul class="chips chips-kit"><li>Technical writing</li><li>SEO</li><li>UI and UX in Figma</li><li>WordPress</li><li>Elementor</li></ul></div>
+    <div class="kit-t kit-hot"><p class="kit-n mono">08</p><h3 class="mono">AI tools I use daily</h3><ul class="chips chips-kit"><li>Claude Code</li><li>Claude</li><li>GitHub Copilot</li></ul></div>
+  </div>
+
+  <div class="train">
+    <div>
+      <p class="list-title mono">Education</p>
+      <ul class="edu-list">
+        <li><b>BSc (Hons) Information Technology, Software Engineering</b><span>SLIIT · 2021 to 2025 · Electives in Machine Learning and Deep Learning</span></li>
+        <li><b>G.C.E. Advanced Level, Physical Science</b><span>Siridhamma College, Galle · 2019</span></li>
+        <li><b>G.C.E. Ordinary Level</b><span>Siridhamma College, Galle · 2016</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="list-title mono">AWS training and certificates</p>
+      <ul class="badges">
+        <li><b>AI-Driven Development Lifecycle Foundations</b><span class="mono">Oct 2026</span></li>
+        <li><b>TestGorilla AWS test, 93rd percentile</b><span class="mono">Oct 2026</span></li>
+        <li><b>Amazon Q Developer Fundamentals</b><span class="mono">May 2026</span></li>
+        <li><b>Serverless training badge</b><span class="mono">Apr 2026</span></li>
+        <li><b>Developing Serverless Solutions on AWS</b><span class="mono">Course</span></li>
+        <li><b>Architecting Serverless Applications</b><span class="mono">Course</span></li>
+        <li><b>Designing Event-Driven Architectures</b><span class="mono">Course</span></li>
+        <li><b>Deploying Serverless Applications</b><span class="mono">Course</span></li>
+        <li><b>Getting into the Serverless Mindset</b><span class="mono">Course</span></li>
+        <li><b>Introduction to Serverless Development</b><span class="mono">Course</span></li>
+        <li><b>API Gateway for Developers</b><span class="mono">Course</span></li>
+        <li><b>Lambda Foundations</b><span class="mono">Course</span></li>
+        <li><b>Cloud Practitioner Essentials</b><span class="mono">Course</span></li>
+        <li><b>AWS Community Day Sri Lanka</b><span class="mono">2026</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 CONTACT ============ -->
+<section class="contact sec-grid" id="contact">
+  <div class="x-head mono on-dark"><span class="x-num">09</span><span>Contact</span><i class="x-rule"></i><span class="x-meta">status: open to part-time writing</span></div>
+  <div class="contact-top">
+    <h2 class="contact-title">Let's build<br>something.</h2>
+    <p class="contact-box mono">// open to
+<i>writing </i> <b>part-time</b>
+<i>formats </i> <b>articles · blogs · SEO · docs</b>
+<i>reach   </i> <b>email · LinkedIn</b>
+<i>base    </i> <b>Colombo, Sri Lanka</b>
+<i>langs   </i> <b>English · Sinhala</b></p>
+  </div>
+  <a class="contact-mail" href="mailto:binaraprabhanga@gmail.com">binaraprabhanga@gmail.com</a>
+  <ul class="contact-links">
+    <li><a href="https://www.linkedin.com/in/binaraprabhanga/" target="_blank" rel="noopener"><span class="mono">01</span><b>LinkedIn</b><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://github.com/Binara-Prabhanga" target="_blank" rel="noopener"><span class="mono">02</span><b>GitHub</b><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://binaraprabhanga.medium.com/" target="_blank" rel="noopener"><span class="mono">03</span><b>Medium</b><i aria-hidden="true">↗</i></a></li>
+  </ul>
+  <footer class="foot mono">
+    <span>© 2026 Binara Prabhanga</span>
+    <span>BPR/26 // end of file</span>
+  </footer>
+</section>
+
+</main>
+
+<script src="beats.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
