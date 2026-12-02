@@ -219,7 +219,7 @@
         el.style.setProperty('--d', d.toFixed(4));
         el.style.setProperty('--ad', Math.min(ad, 3).toFixed(4));
         el.style.zIndex = String(100 - Math.round(ad * 10));
-        el.classList.toggle('is-far', ad > 2.6);
+        el.classList.toggle('is-far', ad > (mobile() ? 1.6 : 2.6));
         el.classList.toggle('is-on', i === on);
       });
       ticks.forEach((t, j) => t.style.setProperty('--f', clamp(cur - j + 1, 0, 1).toFixed(3)));

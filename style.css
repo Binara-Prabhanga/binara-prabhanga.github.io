@@ -362,6 +362,11 @@ button{font:inherit;color:inherit}
   .tick button{width:30px;gap:5px}
   .ctl{width:32px;height:32px}
   .panel{display:none} /* phones show the cards only */
+  /* phone performance: no blur or soft shadows that re-render every frame, and off-screen cards are not painted */
+  .plate{filter:none;will-change:transform,opacity;backface-visibility:hidden}
+  .plate.is-far{visibility:hidden}
+  .plate-face{box-shadow:0 16px 24px -18px rgb(0 0 0/.55)}
+  .plate-shadow{display:none}
   .zoom-hint{bottom:58px}
   .sec{padding:80px 22px}
   .about,.writing,.edu,.music-in{grid-template-columns:1fr}
