@@ -907,7 +907,7 @@
         timer = setTimeout(stop, 4500); return;
       }
       // A hand does not travel in a straight line: it arcs in, overshoots a little, settles, hesitates, then presses.
-      const TOTAL = 3800, STEP = 40;
+      const TOTAL = 2700, STEP = 40;
       const rnd = (lo, hi) => lo + Math.random() * (hi - lo);
       const ease = u => u * u * u * (u * (u * 6 - 15) + 10); // minimum-jerk: slow, fast, slow
       const lerp = (p, q, u) => ({ x: p.x + (q.x - p.x) * u, y: p.y + (q.y - p.y) * u });
@@ -928,14 +928,14 @@
         let prev = S, rot = 0;
         for (let t = 0; t <= TOTAL; t += STEP) {
           let p, sc = 1, o = 1, extra = 0;
-          if (t < 220) { p = { x: S.x + Math.sin(t / 90 + ph) * 1.2, y: S.y }; o = t / 220; }
-          else if (t < 1450) { p = bez(S, C1, C2, O, ease((t - 220) / 1230)); p.x += Math.sin(t / 55 + ph) * 0.9; p.y += Math.cos(t / 47 + ph) * 0.9; }
-          else if (t < 1700) { p = lerp(O, T, ease((t - 1450) / 250)); }
-          else if (t < 1850) { p = { x: T.x + Math.sin((t - 1700) / 40) * 0.8, y: T.y + Math.cos((t - 1700) / 35) * 0.8 }; }
-          else if (t < 2010) { const u = ease((t - 1850) / 160); p = { x: T.x, y: T.y + 2 * u }; sc = 1 - 0.14 * u; extra = -5 * u; }
-          else if (t < 2200) { const u = ease((t - 2010) / 190); p = { x: T.x, y: T.y + 2 * (1 - u) }; sc = 0.86 + 0.17 * u - (u > 0.7 ? 0.03 * (u - 0.7) / 0.3 : 0); extra = -5 * (1 - u); }
-          else if (t < 2800) { p = { x: T.x + Math.sin((t - 2200) / 160 + ph) * 1.6, y: T.y + Math.cos((t - 2200) / 210 + ph) * 1.4 }; }
-          else { const u = ease((t - 2800) / 1000); p = lerp(T, away, u); o = 1 - u; }
+          if (t < 120) { p = { x: S.x + Math.sin(t / 90 + ph) * 1.2, y: S.y }; o = t / 120; }
+          else if (t < 900) { p = bez(S, C1, C2, O, ease((t - 120) / 780)); p.x += Math.sin(t / 55 + ph) * 0.9; p.y += Math.cos(t / 47 + ph) * 0.9; }
+          else if (t < 1100) { p = lerp(O, T, ease((t - 900) / 200)); }
+          else if (t < 1200) { p = { x: T.x + Math.sin((t - 1100) / 40) * 0.8, y: T.y + Math.cos((t - 1100) / 35) * 0.8 }; }
+          else if (t < 1360) { const u = ease((t - 1200) / 160); p = { x: T.x, y: T.y + 2 * u }; sc = 1 - 0.14 * u; extra = -5 * u; }
+          else if (t < 1550) { const u = ease((t - 1360) / 190); p = { x: T.x, y: T.y + 2 * (1 - u) }; sc = 0.86 + 0.17 * u - (u > 0.7 ? 0.03 * (u - 0.7) / 0.3 : 0); extra = -5 * (1 - u); }
+          else if (t < 1900) { p = { x: T.x + Math.sin((t - 1550) / 160 + ph) * 1.6, y: T.y + Math.cos((t - 1550) / 210 + ph) * 1.4 }; }
+          else { const u = ease((t - 1900) / 800); p = lerp(T, away, u); o = 1 - u; }
           const tilt = Math.max(-9, Math.min(7, (p.x - prev.x) * 0.9)) + extra;
           rot = rot * 0.78 + tilt * 0.22; prev = p;
           kf.push({ transform: 'translate(' + (p.x - 17).toFixed(1) + 'px,' + (p.y - 6).toFixed(1) + 'px) rotate(' + rot.toFixed(1) + 'deg) scale(' + sc.toFixed(3) + ')', opacity: +o.toFixed(3), offset: t / TOTAL });
@@ -944,13 +944,13 @@
       }
       const ringKf = [
         { transform: 'scale(.3)', opacity: 0, offset: 0 },
-        { transform: 'scale(.3)', opacity: 0, offset: 1850 / TOTAL },
-        { transform: 'scale(.4)', opacity: 0.9, offset: 1870 / TOTAL },
-        { transform: 'scale(1.9)', opacity: 0, offset: 2500 / TOTAL },
+        { transform: 'scale(.3)', opacity: 0, offset: 1200 / TOTAL },
+        { transform: 'scale(.4)', opacity: 0.9, offset: 1220 / TOTAL },
+        { transform: 'scale(1.9)', opacity: 0, offset: 1850 / TOTAL },
         { transform: 'scale(1.9)', opacity: 0, offset: 1 }
       ];
       [0, 1].forEach(n => {
-        const opt = { duration: TOTAL, delay: n * (TOTAL + 300), easing: 'linear', fill: 'both' };
+        const opt = { duration: TOTAL, delay: n * (TOTAL + 250), easing: 'linear', fill: 'both' };
         anims.push(hand.animate(plan(), opt));
         anims.push(ring.animate(ringKf, opt));
       });
@@ -958,9 +958,9 @@
     }
     ['pointerdown', 'keydown'].forEach(ev => container.addEventListener(ev, stop, true));
     new IntersectionObserver(entries => entries.forEach(en => {
-      if (en.isIntersecting && !seen && !done) { seen = true; timer = setTimeout(run, 700); }
+      if (en.isIntersecting && !seen && !done) { seen = true; timer = setTimeout(run, 150); }
       else if (!en.isIntersecting && seen) stop();
-    }), { threshold: 0.6 }).observe(container);
+    }), { threshold: 0.25 }).observe(container);
     return stop;
   }
   const plate = document.querySelector('[data-plate]');
