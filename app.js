@@ -713,6 +713,14 @@
   const stateEl = plate.querySelector('[data-np-state]');
   const label = t => { if (stateEl) stateEl.textContent = t; };
   ['timeupdate', 'loadedmetadata', 'durationchange'].forEach(ev => audio.addEventListener(ev, paint));
+  // Start fetching the song before it is needed, so Play responds at once: when the Music section is near, or on first touch.
+  let warmed = false;
+  const warm = () => { if (warmed) return; warmed = true; audio.preload = 'auto'; audio.load(); };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { warm(); io.disconnect(); } }, { rootMargin: '1200px 0px' });
+    io.observe(plate);
+  } else warm();
+  ['pointerenter', 'touchstart', 'focusin'].forEach(ev => plate.addEventListener(ev, warm, { once: true, passive: true }));
   // Playing here stops the quiet background loop. Starting the loop pauses the player.
   play.addEventListener('click', () => {
     if (audio.paused) {
