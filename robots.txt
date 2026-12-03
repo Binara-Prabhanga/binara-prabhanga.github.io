@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://binaraprabhanga.is-a.dev/sitemap.xml
